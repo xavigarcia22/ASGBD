@@ -1,0 +1,8 @@
+site_name: ASGBD Xavi Garcia Ferrando
+theme:
+  name: material
+
+nav:
+  - Inici: index.md
+  - Practica1: T02-NEV01_Practica1_xavi_garcia/T02-NEV01_Practica1_xavi_garcia.md
+  - Practica2: T03-NEV01_Practica1_Xavi/T03-NEV01_Practica1_Xavi.md
